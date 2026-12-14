@@ -1,0 +1,18 @@
+# Local secrets / preview scratch — never commit
+token.md
+gh_pat.txt
+metrics-preview.html
+temp.md
+verify-top.png
+catalog-top.png
+catalog-top2.png
+catalog-full.png
+catalog-v2-full.png
+catalog-v2-final.png
+.playwright-mcp/
+
+# Python bytecode from running the profile-cards generator locally
+__pycache__/
+
+# Local Claude Code tooling, not part of the profile
+.claude/

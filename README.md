@@ -1,100 +1,39 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png" alt="Header Image"/>
-</p>
+<p align="center"><img src="metrics/readme/header.svg" width="100%" align="top" alt="Kaushik Yadav, AI and software engineer: LLM systems built to scale"></p>
 
-<h1 align="center">Hey there, I'm <a href="https://github.com/kaushikyadav">Kaushik Yadav</a> 👋🏻</h1>
+<p align="center"><img src="metrics/readme/views.svg" width="100%" alt="Profile views"></p>
 
-<p align="center">
-  <b>AI Engineer | LLM & Multi-Agent Systems | RAG, Voice and Finance AI Systems</b>
-</p>
+## About me
 
-<div align=center> 
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=30&center=true&vCenter=true&width=1000&height=50&lines=AI+Engineer+%7C+LLMs+%26+Multi-Agent+Systems;Building+Production-Ready+AI+That+Actually+Works;Systems+%3E+Models+%7C+Shipping+Over+Hype" alt="Headline" /> 
-</div>
+<p align="center"><img src="metrics/readme/intro.svg" width="100%" align="top" alt="About me. 1: I'm an AI and software engineer: I build LLM systems and make them scale. 2: Most of my work is LLM workflows, agents, RAG and MCP tools. 3: Behind them: queues, data pipelines, Postgres and AWS, tuned for latency and cost. 4: Currently exploring finance AI and risk modelling."></p>
 
+## Find me here
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaushikyadav&label=Profile%20Views&color=32CD32&style=flat" alt="Profile Views"/>
-</p>
-
----
-### 🚀 About Me
-
-- AI Engineer focused on **LLMs, multi-agent systems, and intelligent automation**
-- Strong in **AI + backend engineering**, I enjoy owning products end-to-end
-- Experience building **agent platforms, AI SaaS tools, and ML pipelines**
-- Exploring Finance AI systems and Risk modelling
-
----
-## 🌍 Connect With Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/kaushik-yadav05/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="48"/>
-  </a>
-  <a href="https://leetcode.com/kaushik-yadav/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/leetcode/leetcode-original.svg" height="48"/>
-  </a>
-  <a href="mailto:kaushiky005@gmail.com">
-    <img src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000" height="48"/>
-  </a>
-  <a href="https://codeforces.com/profile/kaushik_yadav">
-    <img src="https://img.icons8.com/?size=100&id=GO78dOMqYNlA&format=png&color=000000" height="48"/>
-  </a>
-  <a href="https://www.codechef.com/users/kaushik_yadav">
-    <img src="https://img.icons8.com/?size=100&id=LnZMjt9rZC3d&format=png&color=000000" height="48"/>
-  </a>
-</p>
-
----
-
-## 🧰 Tech Stack & Tools
-
-<table align="center">
+<table>
   <tr>
-    <th width="260">Languages</th>
-    <th width="260">AI / ML</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,cpp,js,ts" height="56" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow" height="56" />
-    </td>
+    <td align="center"><a href="https://www.linkedin.com/in/kaushik-yadav05/"><img src="metrics/readme/link-linkedin.svg" width="84" height="66" alt="LinkedIn"></a></td>
+    <td align="center"><a href="https://leetcode.com/kaushik-yadav/"><img src="metrics/readme/link-leetcode.svg" width="84" height="66" alt="LeetCode"></a></td>
+    <td align="center"><a href="mailto:kaushiky005@gmail.com"><img src="metrics/readme/link-gmail.svg" width="84" height="66" alt="Email"></a></td>
+    <td align="center"><a href="https://codeforces.com/profile/kaushik_yadav"><img src="metrics/readme/link-codeforces.svg" width="84" height="66" alt="Codeforces"></a></td>
+    <td align="center"><a href="https://www.codechef.com/users/kaushik_yadav"><img src="metrics/readme/link-codechef.svg" width="84" height="66" alt="CodeChef"></a></td>
   </tr>
 </table>
 
-<table align="center">
-  <tr>
-    <th width="500">Backend / Cloud / DB</th>
-    <th width="320">Tools</th>
-  </tr>
-  <tr>
-      <td align="center">
-      <img src="https://skillicons.dev/icons?i=fastapi,postgresql,mongodb,redis,docker,rabbitmq,aws" height="56" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux" height="56" />
-    </td>
-  </tr>
-</table>
+## GitHub activity
 
----
+<p align="center"><img src="metrics/readme/grade.svg" width="100%" align="top" alt="GitHub activity as a mountain range: contributions, all-time total, pull requests, issues, repos contributed to, stars, current and longest streak, languages, and grade A- (top 26%)"></p>
 
-## 📊 GitHub Activity
-<table align="left">
-  <tr>
-    <td>
-      <img width src="metrics/core.svg" />      
-    </td>
-    <td>
-      <img src="metrics/leetcode.svg" />     
-    </td>
-  </tr>
-</table>
-<p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=kaushik-yadav&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=false&summary=false&profile=false" alt="GitHub Insights" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushik-yadav&theme=react-dark&hide_border=true" />
-</p>
+## Tech stack
+
+<p align="center"><img src="metrics/readme/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Python, JavaScript, TypeScript, C++, SQL. AI and ML: PyTorch, Hugging Face, scikit-learn, pandas, Jupyter, LangSmith; LLMs, evals, fine-tuning (LoRA, QLoRA). Agents and LLM apps: LangChain, LangGraph, MCP, Pinecone, Chroma; RAG, multi-agent workflows, vector search. Backend and data: FastAPI, PostgreSQL, MongoDB, Redis, RabbitMQ, PySpark; MySQL, Streamlit, ETL pipelines. Cloud and tools: AWS, Docker, GitLab, Git, Linux; Bedrock, ECS, Fargate, CI/CD"></p>
+
+## Open source
+
+<p align="center"><img src="metrics/readme/oss.svg" width="100%" align="top" alt="Open-source contributions"></p>
+
+## Competitive programming
+
+<p align="center"><img src="metrics/readme/coding.svg" width="100%" align="top" alt="Competitive programming ratings on Codeforces, LeetCode and CodeChef"></p>
+
+## Trophies
+
+<p align="center"><img src="metrics/readme/trophy.svg" width="100%" align="top" alt="Trophies"></p>
