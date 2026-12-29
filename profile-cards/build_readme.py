@@ -25,7 +25,7 @@ sys.dont_write_bytecode = True
 from readme import extras, lib, views  # noqa: E402
 
 CARDS = ["oss", "trophy"]
-VIEWS_USER = "kaushik-yadav"
+VIEWS_USER = "kaushikyadav"  # the counter the profile has used since 2024 (the README loads it as a hidden image, so visits count)
 
 
 def fetch_logos(repos, logos):
@@ -84,6 +84,14 @@ def main():
             failed.append(name)
             traceback.print_exc()
     print(f"drew {len(files) - len(failed)} of {len(files)} images" + (f"; kept the old {', '.join(failed)}" if failed else ""))
+    try:  # shrink what was just drawn (fonts cut to the glyphs used, logos to WebP): the README loads much faster
+        import optimize
+        for name in files:
+            f = out / f"{name}.svg"
+            if name not in failed and f.exists():
+                f.write_text(optimize.optimize(f.read_text(encoding="utf8")), encoding="utf8", newline="\n")
+    except Exception:
+        traceback.print_exc()  # an unoptimised card is still a correct card
     if len(failed) == len(files):
         sys.exit(1)
 

@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install the card optimiser's libraries
+        run: pip install fonttools==4.55.3 brotli==1.1.0 pillow==11.0.0
+
       # METRICS_TOKEN must be a classic PAT with the repo scope so private work is counted.
       - name: Generate cards
         env:
