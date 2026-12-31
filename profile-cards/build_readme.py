@@ -3,7 +3,7 @@
   python profile-cards/build_readme.py                      # fetch with $GH_TOKEN, write metrics/readme/*.svg
   python profile-cards/build_readme.py --data stats.json    # redraw from saved stats (views taken from the file, or fetched)
 
-Redrawn every run: grade.svg (GitHub activity mountains), views.svg, oss.svg, coding.svg, trophy.svg.
+Redrawn every run: grade.svg (GitHub activity mountains), views.svg, oss.svg (Collector cards, every project), coding.svg.
 Fixed images, kept as committed: header.svg (animated banner), stack.svg, intro.svg, link-*.svg.
 """
 import argparse
@@ -19,12 +19,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-sys.path.insert(1, str(HERE / "mountain"))
+sys.path.insert(1, str(HERE / "vendored"))
 sys.dont_write_bytecode = True
 
 from readme import extras, lib, views  # noqa: E402
 
-CARDS = ["oss", "trophy"]
+CARDS = []  # readme/ package cards still drawn here (oss and trophies moved/removed)
 VIEWS_USER = "kaushikyadav"  # the counter the profile has used since 2024 (the README loads it as a hidden image, so visits count)
 
 
@@ -39,11 +39,22 @@ def fetch_logos(repos, logos):
 
 
 def mountain(d):
-    """The GitHub activity card: vendored variant code in profile-cards/mountain."""
+    """The GitHub activity card: vendored variant code in profile-cards/vendored."""
     import lib as mlib  # the vendored helper module (not readme.lib)
     import cmount2
     name, h, fn = next(v for v in mlib.VARIANTS if v[0] == "Final: toothed coin")
     return mlib.document("GitHub activity", h, fn(d))
+
+
+def open_source(d):
+    """Open Source Contributions: Collector cards, one card per project however many there are."""
+    import re
+    import lib as mlib
+    import oss3a
+    mlib.X["avatars"].update(lib.LOGOS)  # tonight's owner logos, so a new project brings its own
+    body = oss3a.shell(*oss3a.v2(d))
+    h = int(re.search(r'data-h="(\d+)"', body).group(1))
+    return mlib.document("Open source contributions", h, body)
 
 
 def main():
@@ -74,6 +85,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     files = {n: (lambda title=title, h=h, fn=fn: lib.document(title, h, fn(d))) for n, title, h, fn in jobs}
     files["grade"] = lambda: mountain(d)
+    files["oss"] = lambda: open_source(d)
     files["views"] = lambda: lib.document("Profile views", views.H, views.card(d.get("views") or views.fetch_views(VIEWS_USER)))
     for name, draw in files.items():
         try:

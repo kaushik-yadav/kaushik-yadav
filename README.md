@@ -26,16 +26,12 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/kaushik-yadav/kaushik-yadav/main/metrics/readme/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Python, JavaScript, TypeScript, C++, SQL. AI and ML: PyTorch, Hugging Face, scikit-learn, pandas, Jupyter, LangSmith; LLMs, evals, fine-tuning (LoRA, QLoRA). Agents and LLM apps: LangChain, LangGraph, MCP, Pinecone, Chroma; RAG, multi-agent workflows, vector search. Backend and data: FastAPI, PostgreSQL, MongoDB, Redis, RabbitMQ, PySpark; MySQL, Streamlit, ETL pipelines. Cloud and tools: AWS, Docker, GitLab, Git, Linux; Bedrock, ECS, Fargate, CI/CD"></p>
 
-## Open source
+## Open Source Contributions
 
 <p align="center"><img src="https://raw.githubusercontent.com/kaushik-yadav/kaushik-yadav/main/metrics/readme/oss.svg" width="100%" align="top" alt="Open-source contributions"></p>
 
 ## Competitive programming
 
 <p align="center"><img src="https://raw.githubusercontent.com/kaushik-yadav/kaushik-yadav/main/metrics/readme/coding.svg" width="100%" align="top" alt="Competitive programming ratings on Codeforces, LeetCode and CodeChef"></p>
-
-## Trophies
-
-<p align="center"><img src="https://raw.githubusercontent.com/kaushik-yadav/kaushik-yadav/main/metrics/readme/trophy.svg" width="100%" align="top" alt="Trophies"></p>
 
 <img src="https://komarev.com/ghpvc/?username=kaushikyadav" width="0" height="0" alt="">
